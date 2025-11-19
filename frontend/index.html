@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice to Text | AI Transcriber</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Voice to Text</h1>
+            <p>Upload your audio, and we'll handle the rest.</p>
+        </header>
+
+        <div class="upload-card" id="drop-zone">
+            <input type="file" id="file-input" accept="audio/*" hidden>
+            <div class="icon-container">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="upload-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </div>
+            <h3>Drag & Drop or Click to Upload</h3>
+            <p class="subtext">Supports MP3, WAV, M4A, and more</p>
+        </div>
+
+        <div class="loading-container" id="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>Transcribing...</p>
+        </div>
+
+        <div class="result-card" id="result-card" style="display: none;">
+            <div class="result-header">
+                <span class="badge" id="language-badge">Detected: English</span>
+                <button class="copy-btn" id="copy-btn">Copy Text</button>
+            </div>
+            <div class="result-content">
+                <p id="transcription-text"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
